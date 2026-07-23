@@ -46,7 +46,7 @@ This backend project provides complete CRUD operations for managing notes and de
 ---
 
 # Project Structure
-
+```text
 
 notes-api
 │
@@ -67,7 +67,7 @@ notes-api
 ├── package.json               # Project dependencies
 ├── package-lock.json
 └── server.js                  # Application entry point
-
+```
 
 ---
 
