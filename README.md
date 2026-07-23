@@ -1,5 +1,4 @@
 
-`markdown
 # Notes API Backend
 
 A professional RESTful Notes API built using **Node.js, Express.js, MongoDB Atlas, and Mongoose**.
@@ -205,7 +204,7 @@ Deletes a note permanently from the database.
 ---
 
 # Architecture
-
+```text
 This project follows MVC (Model-View-Controller) architecture.
 
 
@@ -223,7 +222,7 @@ Models
        ↓
 MongoDB Atlas
 
-
+```
 ---
 
 # MVC Components
@@ -323,14 +322,12 @@ Computer Science Student
 
 # Project Status
 
-✅ Completed
+- Completed
 
-✅ REST API Implemented
+- REST API Implemented
 
-✅ MongoDB Integrated
+- MongoDB Integrated
 
-✅ CRUD Operations Completed
+- CRUD Operations Completed
 
-✅ MVC Architecture Applied
-
-`
+- MVC Architecture Applied
